@@ -1,0 +1,16 @@
+# Extra packages for the research notebooks (install backend/requirements.txt first).
+jupyter
+ipykernel
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.5.0
+scikit-learn==1.7.2
+skfolio
+optuna==4.5.0
+rich==14.1.0
+tqdm==4.67.1
+shimmy==2.0.0
+sb3-contrib==2.7.0
+tensorboard==2.20.0
+yfinance==0.2.66
+python-binance==1.0.29

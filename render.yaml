@@ -1,0 +1,17 @@
+# Render blueprint for the TradingEnv service (backend/env_service.py).
+# After deploying, point the Flask API at it:
+#   TRADEBOT_ENV_BACKEND=remote TRADING_API_URL=https://<service>.onrender.com
+services:
+  - type: web
+    name: trading-env-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements-env-service.txt
+    startCommand: uvicorn env_service:app --host 0.0.0.0 --port $PORT
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.8
+      - key: TRADING_API_KEY      # optional shared secret; set the same value for the Flask API
+        sync: false

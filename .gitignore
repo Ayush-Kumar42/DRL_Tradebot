@@ -1,32 +1,34 @@
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Environment variables
+# --- Secrets -----------------------------------------------------------------
 .env
+.env.*
+!.env.example
+api.txt
+*_keys
 
-# Python cache
+# --- Python ------------------------------------------------------------------
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
-
-# Jupyter
+.venv/
+venv/
 .ipynb_checkpoints/
+*.log
 
-# IDE files
-.vscode/
-.idea/
+# --- Node / frontend ---------------------------------------------------------
+node_modules/
+frontend/build/
+frontend/dist/
 
-# OS files
+# --- Data, results and training artefacts (kept locally, never committed) ----
+data/**
+!data/README.md
+results/
+models/training_logs/
+models/*.zip
+!models/ppo_trading_bot_enhanced.zip
+temp_backtest_data.csv
+
+# --- OS / editor -------------------------------------------------------------
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-*.csv
+.vscode/
+.idea/
