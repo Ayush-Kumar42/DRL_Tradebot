@@ -358,6 +358,7 @@ model stays valid, and each one is marked in the code.
   this difference.
 - **Costs.** No fees, spread or slippage are modelled. Hurst is recomputed every step (O(n²)),
   so long backtests are slow.
+- **Retraining** - Many improvements have been made since the best trained model, but training requires an immense amount of time for loss to plateau, and is too expensive to be carried out under the scope of this project.
 
 ---
 
